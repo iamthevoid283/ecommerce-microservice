@@ -1,0 +1,18 @@
+dependencies {
+    // No Spring Boot starter needed for common module
+    implementation 'org.springframework:spring-context'
+    implementation 'org.springframework:spring-web'
+    implementation 'com.fasterxml.jackson.core:jackson-databind'
+    
+    // Kafka for event DTOs and configuration
+    implementation 'org.springframework.kafka:spring-kafka'
+}
+
+// Common module should not be bootable
+bootJar {
+    enabled = false
+}
+
+jar {
+    enabled = true
+}
