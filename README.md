@@ -23,8 +23,10 @@ All project documentation is available in the [`docs/`](./docs) directory:
 |----------|-------------|
 | [ARCHITECTURE.md](./docs/ARCHITECTURE.md) | System architecture with diagrams |
 | [PROJECT_STRUCTURE.md](./docs/PROJECT_STRUCTURE.md) | Detailed project structure |
-| [QUICKSTART.md](./docs/QUICKSTART.md) | Quick start guide |
+| [QUICKSTART.md](./docs/QUICKSTART.md) | Quick start guide (Vietnamese) |
+| [TEST_CASES.md](./docs/TEST_CASES.md) | API test cases & examples |
 | [README.md](./docs/README.md) | Detailed README |
+| [SECURITY.md](./docs/SECURITY.md) | Security & authentication |
 | [SETUP_COMPLETE.md](./docs/SETUP_COMPLETE.md) | Setup completion guide |
 
 ## Services
